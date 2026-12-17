@@ -14,7 +14,7 @@ Top: lavender oil 0.60 g, mandarin oil 0.60 g, petitgrain oil 0.45 g, blackcurra
 Heart: lavender oil 0.30 g, orange blossom absolute 0.45 g, jasmine absolute 0.30 g.
 Base: musk fragrance oil 0.45 g, vanilla absolute 0.30 g, cedarwood oil 0.30 g, synthetic ambergris accord 0.10 g.
 Perfumer's alcohol 26.00 g.
-Weigh base, then heart, then top into the bottle; add the alcohol, cap, label with the date, and swirl. Rest sealed in the dark 14 days, shaking gently once a day, then 2 days still; pour through a coffee filter into a spray bottle.
+Weigh base, then heart, then top into a clean glass bottle; add the alcohol, cap, label with the date, and swirl. Rest sealed in the dark 14 days, shaking gently once a day, then 2 days still; pour through a coffee filter into a 30 ml spray bottle.
 Patch test: dab a little inside one elbow, wait 24 hours, and do not use it if redness or itching appears.
 ```
 
